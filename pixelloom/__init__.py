@@ -15,7 +15,7 @@
 
 from .canvas import TRANSPARENT, Canvas
 from .palette import Palette, hex_to_rgb, rgb_to_hex
-from . import clean, critique, draw, gridfab, isoparts, noise, paint, palettes, passes, render, shading, volume
+from . import clean, critique, draw, gridfab, isoparts, noise, paint, palettes, passes, render, shading, sketch, volume
 from .render import (
     save_contact_sheet,
     save_gif,
@@ -44,6 +44,7 @@ __all__ = [
     "palettes",
     "render",
     "shading",
+    "sketch",
     "volume",
     "rgb_to_hex",
     "save_contact_sheet",
