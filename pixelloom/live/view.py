@@ -122,13 +122,9 @@ class LiveView:
         self._running = True
         self._server = serve(self)
         if open_browser:
-            import subprocess
+            import webbrowser
 
-            subprocess.Popen(
-                ["xdg-open", self.url],
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-            )
+            webbrowser.open(self.url)
         return self
 
     def stop(self) -> None:
